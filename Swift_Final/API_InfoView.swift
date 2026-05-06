@@ -9,7 +9,14 @@ import SwiftUI
 
 struct API_InfoView: View {
     var body: some View {
-        Text(/*@START_MENU_TOKEN@*/"Hello, World!"/*@END_MENU_TOKEN@*/)
+        Text("PlayerDB")
+            .font(.title)
+        Text("https://playerdb.co/")
+            .font(.headline)
+            .padding()
+        Text("Student: Joshua Schumann")
+            .font(.caption)
+            .padding()
     }
 }
 

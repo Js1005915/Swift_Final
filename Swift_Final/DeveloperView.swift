@@ -8,8 +8,27 @@
 import SwiftUI
 
 struct DeveloperView: View {
+    
+    
     var body: some View {
-        Text(/*@START_MENU_TOKEN@*/"Hello, World!"/*@END_MENU_TOKEN@*/)
+        ForEach(Developer.allCases) {
+            dev in
+            
+            //checks if the dev case is the passion one, cuz it uses the dev.image to import the gdlogo
+            if dev.rawValue == "I love coding in Godot!" {
+                Text(dev.rawValue)
+                    .font(.subheadline)
+                    
+                Image(dev.image)
+                    .padding()
+            }
+            else {
+                Text(dev.rawValue)
+                    .font(.title)
+                    .padding()
+            }
+        }
+       
     }
 }
 
